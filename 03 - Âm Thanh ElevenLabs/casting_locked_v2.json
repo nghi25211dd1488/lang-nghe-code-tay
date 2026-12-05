@@ -1,0 +1,117 @@
+{
+  "series": "Làng Nghề Code Tay",
+  "version": "2.0-locked",
+  "updated_at": "2026-12-05",
+  "recommended_models": {
+    "expressive_tagged": "eleven_v3",
+    "ultra_stable_clean": "eleven_multilingual_v2"
+  },
+  "audio_mastering_standard": {
+    "integrated_loudness_lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "sample_rate_hz": 48000,
+    "room_tone_bed_dbfs": -30.0,
+    "burn_in_subtitles": false
+  },
+  "characters": {
+    "narrator": {
+      "role": "Người dẫn chuyện (DẪN)",
+      "voice_name": "Nhật Phong",
+      "voice_id": "6adFm46eyy74snVn6YrT",
+      "dialect": "Bắc chuẩn (Hà Nội trẻ, ấm, hóm hỉnh tiết chế)",
+      "settings": {
+        "stability": 0.58,
+        "similarity_boost": 0.80,
+        "style": 0.15,
+        "speed": 0.97,
+        "use_speaker_boost": true
+      },
+      "golden_calibration_line": "Năm hai nghìn không trăm bảy mươi lăm, nhân loại giải quyết mọi rắc rối trên đời chỉ bằng một câu ra lệnh cho Tổng Đài."
+    },
+    "ong_ca_ban": {
+      "role": "Ông Cả Bàn (78 tuổi)",
+      "voice_name": "Ngoc Ngan",
+      "voice_id": "qLk6yIwQI3GT5JfYLzBU",
+      "dialect": "Bắc cổ điển (trầm, đanh gọn, dứt khoát từng nhịp)",
+      "settings": {
+        "stability": 0.62,
+        "similarity_boost": 0.85,
+        "style": 0.10,
+        "speed": 0.90,
+        "use_speaker_boost": true
+      },
+      "golden_calibration_line": "Phím in chữ để mắt nhìn. Phím mòn hết chữ là để mười đầu ngón tay tự nhớ."
+    },
+    "ba_hai": {
+      "role": "Bà Hai Rì Bớt (72 tuổi)",
+      "voice_name": "An",
+      "voice_id": "Q7XJO40lrbzqrkrnlA7V",
+      "dialect": "Bắc dân gian (ấm áp, xởi lởi, nhịp nhanh hoạt bát)",
+      "settings": {
+        "stability": 0.42,
+        "similarity_boost": 0.80,
+        "style": 0.28,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "golden_calibration_line": "Suỵt! Đứng im ngoài bậc cửa cho bà nghe nốt nhịp thở của nó nào."
+    },
+    "ti_prompt": {
+      "role": "Tí Prompt — Lê Minh Trí (12 tuổi)",
+      "voice_name": "Hao",
+      "voice_id": "M0rVwr32hdQ5UXpkI3ni",
+      "dialect": "Nam Bộ (lớn lên tại Nam Sài Gòn, lanh lợi, giàu cảm xúc)",
+      "post_fx_note": "Nếu cần chất giọng trẻ em 12 tuổi sáng hơn trong DAW, nâng nhẹ Formant Shift +1.2 đến +1.6 semitones giữ nguyên tốc độ.",
+      "settings": {
+        "stability": 0.40,
+        "similarity_boost": 0.78,
+        "style": 0.30,
+        "speed": 1.08,
+        "use_speaker_boost": true
+      },
+      "golden_calibration_line": "Ủa?! Gì kỳ vậy trời?! Bước ra có mạng, bước vô mất tiêu?!"
+    },
+    "tu_qa": {
+      "role": "Chị Tư QA (45 tuổi)",
+      "voice_name": "Tu QA – Design 1 Hanoi Stern",
+      "voice_id": "RCJLdiuZAkrzo3PTdQZ7",
+      "dialect": "Bắc Hà Nội sắc sảo (rành mạch, chuẩn mực, ấm ngầm)",
+      "settings": {
+        "stability": 0.52,
+        "similarity_boost": 0.84,
+        "style": 0.20,
+        "speed": 0.98,
+        "use_speaker_boost": true
+      },
+      "golden_calibration_line": "Nấu nồi canh mới nếm lúc nước sôi đã vội bắc xuống rồi."
+    },
+    "sau_trien_khai": {
+      "role": "Anh Sáu Triển Khai (38 tuổi)",
+      "voice_name": "Trung Dương",
+      "voice_id": "Ihm6MB7Bh5nmpvzsvw4o",
+      "dialect": "Bắc mộc mạc (khỏe, chân chất, dứt khoát)",
+      "settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.82,
+        "style": 0.15,
+        "speed": 1.00,
+        "use_speaker_boost": true
+      },
+      "golden_calibration_line": "Cầm lấy. Đem về đặt lên bàn cho ông Cả."
+    },
+    "giam_doc_so_hoa": {
+      "role": "Giám đốc Số Hoá — Trần Đức Khải (50 tuổi)",
+      "voice_name": "Đặng Tùng Duy",
+      "voice_id": "3VnrjnYrskPMDsapTr8X",
+      "dialect": "Bắc hành chính (điềm tĩnh, cực kỳ lịch thiệp, áp lực ngầm)",
+      "settings": {
+        "stability": 0.68,
+        "similarity_boost": 0.85,
+        "style": 0.08,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "golden_calibration_line": "Tính từ hôm nay đến đúng Rằm Tháng Tám, bà con có trọn vẹn một trăm ngày."
+    }
+  }
+}
